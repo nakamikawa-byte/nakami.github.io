@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教育ニュースダイジェスト - インフォグラフィック</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'M PLUS Rounded 1c', sans-serif;
+        }
+        .card-icon {
+            width: 50px;
+            height: 50px;
+        }
+        .card {
+             transition: transform 0.3s ease, box-shadow 0.3s ease;
+             will-change: transform;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 p-4 sm:p-6 md:p-8">
+
+    <div class="max-w-6xl mx-auto">
+
+        <!-- Header -->
+        <header class="text-center mb-10">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-700 tracking-tight">
+                <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">
+                    教育ニュースダイジェスト
+                </span>
+            </h1>
+            <p class="text-lg text-slate-500 mt-2">2025年9月4日 | 注目の動向をインフォグラフィックで解説</p>
+        </header>
+
+        <!-- Main Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Category: 政策・行政 -->
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold text-blue-600 border-b-4 border-blue-200 pb-2 flex items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+                    政策・行政
+                </h2>
+                <!-- Card 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg border border-slate-200 card">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-blue-100 p-3 rounded-full">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">文部科学省</h3>
+                            <p class="text-slate-600 mt-2">2025年度概算要求で<strong class="text-blue-600">教員定数・処遇改善</strong>に1.6兆円を計上。また、義務教育学校は全国で261校に増加。</p>
+                            <a href="https://reseed.resemom.jp/category/education/mext/latest/" target="_blank" rel="noopener noreferrer" class="text-blue-500 hover:underline mt-3 inline-block text-sm">ソース元へ &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                 <!-- Card 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg border border-slate-200 card">
+                     <div class="flex items-start gap-4">
+                        <div class="bg-teal-100 p-3 rounded-full">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-teal-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">東京都</h3>
+                            <p class="text-slate-600 mt-2"><strong class="text-teal-600">デジタル活用</strong>した「新たな教育スタイル」を推進。モデル校で遠隔授業の単位認定などを研究。</p>
+                            <a href="https://www.kyoiku-press.com/post-299983/" target="_blank" rel="noopener noreferrer" class="text-teal-500 hover:underline mt-3 inline-block text-sm">ソース元へ &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                 <!-- Card 3 -->
+                 <div class="bg-white p-6 rounded-2xl shadow-lg border border-slate-200 card">
+                     <div class="flex items-start gap-4">
+                        <div class="bg-sky-100 p-3 rounded-full">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-sky-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">埼玉県</h3>
+                            <p class="text-slate-600 mt-2">学校での<strong class="text-sky-600">盗撮防止</strong>のため、新しいガイドラインを策定。県立学校や市町村教委に配布。</p>
+                             <a href="https://reseed.resemom.jp/article/2025/09/02/11615.html" target="_blank" rel="noopener noreferrer" class="text-sky-500 hover:underline mt-3 inline-block text-sm">ソース元へ &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category: 人事・不祥事 -->
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold text-red-600 border-b-4 border-red-200 pb-2 flex items-center gap-3">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /></svg>
+                    人事・不祥事
+                </h2>
+                <!-- Card 4 -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg border border-slate-200 card">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-red-100 p-3 rounded-full">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636" /></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">千葉県・静岡県</h3>
+                            <p class="text-slate-600 mt-2">教職員による<strong class="text-red-600">わいせつ行為</strong>などが相次ぎ、懲戒免職処分が報じられる。信頼回復が課題に。</p>
+                            <a href="https://www.youtube.com/watch?v=TTR8W0G-xzo" target="_blank" rel="noopener noreferrer" class="text-red-500 hover:underline mt-3 inline-block text-sm">ソース元へ &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                 <!-- Card 5 -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg border border-slate-200 card">
+                     <div class="flex items-start gap-4">
+                        <div class="bg-amber-100 p-3 rounded-full">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-amber-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">埼玉県</h3>
+                            <p class="text-slate-600 mt-2"><strong class="text-amber-600">体罰・暴言</strong>の被害を受けた児童・生徒数が前年度から<strong class="text-amber-600">倍増</strong>。対策が急務。</p>
+                            <a href="https://www.kyoiku-press.com/post-tag/%E5%9F%BC%E7%8E%89%E7%9C%8C/" target="_blank" rel="noopener noreferrer" class="text-amber-500 hover:underline mt-3 inline-block text-sm">ソース元へ &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category: その他 -->
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold text-purple-600 border-b-4 border-purple-200 pb-2 flex items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z" /></svg>
+                    その他
+                </h2>
+                <!-- Card 6 -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg border border-slate-200 card">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-purple-100 p-3 rounded-full">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-purple-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">東京都</h3>
+                            <p class="text-slate-600 mt-2">保護者による<strong class="text-purple-600">カスタマーハラスメント</strong>への対応を有識者会議で検討中。年内にマニュアル策定の方針。</p>
+                            <a href="https://www.youtube.com/watch?v=7A3yC-CIwH0" target="_blank" rel="noopener noreferrer" class="text-purple-500 hover:underline mt-3 inline-block text-sm">ソース元へ &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
+
